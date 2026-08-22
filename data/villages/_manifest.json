@@ -1,0 +1,167 @@
+[
+  {
+    "district": "Ajmer",
+    "file": "ajmer.geojson",
+    "village_count": 1123
+  },
+  {
+    "district": "Alwar",
+    "file": "alwar.geojson",
+    "village_count": 2074
+  },
+  {
+    "district": "Banswara",
+    "file": "banswara.geojson",
+    "village_count": 1517
+  },
+  {
+    "district": "Baran",
+    "file": "baran.geojson",
+    "village_count": 1229
+  },
+  {
+    "district": "Barmer",
+    "file": "barmer.geojson",
+    "village_count": 2465
+  },
+  {
+    "district": "Bharatpur",
+    "file": "bharatpur.geojson",
+    "village_count": 1534
+  },
+  {
+    "district": "Bhilwara",
+    "file": "bhilwara.geojson",
+    "village_count": 1843
+  },
+  {
+    "district": "Bikaner",
+    "file": "bikaner.geojson",
+    "village_count": 925
+  },
+  {
+    "district": "Bundi",
+    "file": "bundi.geojson",
+    "village_count": 884
+  },
+  {
+    "district": "Chittorgarh",
+    "file": "chittorgarh.geojson",
+    "village_count": 1738
+  },
+  {
+    "district": "Churu",
+    "file": "churu.geojson",
+    "village_count": 909
+  },
+  {
+    "district": "Dausa",
+    "file": "dausa.geojson",
+    "village_count": 1115
+  },
+  {
+    "district": "Dholpur",
+    "file": "dholpur.geojson",
+    "village_count": 827
+  },
+  {
+    "district": "Dungarpur",
+    "file": "dungarpur.geojson",
+    "village_count": 993
+  },
+  {
+    "district": "Ganganagar",
+    "file": "ganganagar.geojson",
+    "village_count": 3034
+  },
+  {
+    "district": "Hanumangarh",
+    "file": "hanumangarh.geojson",
+    "village_count": 1913
+  },
+  {
+    "district": "Jaipur",
+    "file": "jaipur.geojson",
+    "village_count": 2202
+  },
+  {
+    "district": "Jaisalmer",
+    "file": "jaisalmer.geojson",
+    "village_count": 801
+  },
+  {
+    "district": "Jalore",
+    "file": "jalore.geojson",
+    "village_count": 805
+  },
+  {
+    "district": "Jhalawar",
+    "file": "jhalawar.geojson",
+    "village_count": 1615
+  },
+  {
+    "district": "Jhunjhunu",
+    "file": "jhunjhunu.geojson",
+    "village_count": 945
+  },
+  {
+    "district": "Jodhpur",
+    "file": "jodhpur.geojson",
+    "village_count": 1846
+  },
+  {
+    "district": "Karauli",
+    "file": "karauli.geojson",
+    "village_count": 892
+  },
+  {
+    "district": "Kota",
+    "file": "kota.geojson",
+    "village_count": 885
+  },
+  {
+    "district": "Nagaur",
+    "file": "nagaur.geojson",
+    "village_count": 1610
+  },
+  {
+    "district": "Pali",
+    "file": "pali.geojson",
+    "village_count": 1041
+  },
+  {
+    "district": "Pratapgarh",
+    "file": "pratapgarh.geojson",
+    "village_count": 1006
+  },
+  {
+    "district": "Rajsamand",
+    "file": "rajsamand.geojson",
+    "village_count": 1060
+  },
+  {
+    "district": "Sawai Madhopur",
+    "file": "sawai_madhopur.geojson",
+    "village_count": 818
+  },
+  {
+    "district": "Sikar",
+    "file": "sikar.geojson",
+    "village_count": 1184
+  },
+  {
+    "district": "Sirohi",
+    "file": "sirohi.geojson",
+    "village_count": 487
+  },
+  {
+    "district": "Tonk",
+    "file": "tonk.geojson",
+    "village_count": 1192
+  },
+  {
+    "district": "Udaipur",
+    "file": "udaipur.geojson",
+    "village_count": 2500
+  }
+]

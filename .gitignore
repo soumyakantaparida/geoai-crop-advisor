@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Environment / secrets
+.env
+.env.local
+
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Raw source village file - too large for git (180MB+). Keep the
+# converted, web-ready output in data/villages/ instead.
+*.GeoJSON
+!data/villages/*.geojson
+
+# Logs
+*.log

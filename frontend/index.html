@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GeoAI Crop Advisor — Rajasthan</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.draw/1.0.4/leaflet.draw.css" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="app">
+  <header id="topbar">
+    <h1>🌾 GeoAI Crop Advisor <span class="subtitle">Rajasthan — data-driven crop switch guidance</span></h1>
+    <div id="mode-badge" class="badge">checking backend…</div>
+  </header>
+
+  <div id="layout">
+
+    <aside id="sidebar">
+      <section class="panel">
+        <h2>1. Choose your plot</h2>
+        <div class="field">
+          <label for="district-select">District</label>
+          <select id="district-select">
+            <option value="">Loading districts…</option>
+          </select>
+        </div>
+        <p class="hint">Pick a district to load its village boundaries, then either <b>click a village</b> on the map,
+          or draw a custom box (max 1&nbsp;km²) using the ▭ tool on the map's top-left.</p>
+        <div id="aoi-status" class="aoi-status">No plot selected yet.</div>
+        <button id="clear-aoi-btn" class="btn-secondary" disabled>Clear selection</button>
+      </section>
+
+      <section class="panel">
+        <h2>2. Advisory weights</h2>
+        <p class="hint">Adjust how much each factor matters. They're normalized automatically.</p>
+        <div class="weight-row">
+          <label>Climate fit <span id="w-climate_fit-val">35%</span></label>
+          <input type="range" min="0" max="100" value="35" id="w-climate_fit" class="weight-slider">
+        </div>
+        <div class="weight-row">
+          <label>Trend resilience <span id="w-trend_resilience-val">25%</span></label>
+          <input type="range" min="0" max="100" value="25" id="w-trend_resilience" class="weight-slider">
+        </div>
+        <div class="weight-row">
+          <label>Traditional continuity <span id="w-traditional_continuity-val">15%</span></label>
+          <input type="range" min="0" max="100" value="15" id="w-traditional_continuity" class="weight-slider">
+        </div>
+        <div class="weight-row">
+          <label>Water sustainability <span id="w-water_sustainability-val">15%</span></label>
+          <input type="range" min="0" max="100" value="15" id="w-water_sustainability" class="weight-slider">
+        </div>
+        <div class="weight-row">
+          <label>Yield confidence <span id="w-yield_confidence-val">10%</span></label>
+          <input type="range" min="0" max="100" value="10" id="w-yield_confidence" class="weight-slider">
+        </div>
+      </section>
+
+      <section class="panel">
+        <button id="analyze-btn" class="btn-primary" disabled>Analyze this plot</button>
+        <div id="analyze-status" class="hint"></div>
+      </section>
+    </aside>
+
+    <main id="map-wrap">
+      <div id="map"></div>
+    </main>
+
+    <aside id="results" class="results-hidden">
+      <div id="results-content"></div>
+    </aside>
+
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.draw/1.0.4/leaflet.draw.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/turf.js/6.5.0/turf.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
